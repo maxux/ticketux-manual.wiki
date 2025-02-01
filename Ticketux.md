@@ -1,0 +1,1 @@
+Manuel d'utilisation (en français) de la plateforme Ticketux pour les Organisateurs.
