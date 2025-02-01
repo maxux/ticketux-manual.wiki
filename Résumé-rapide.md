@@ -1,0 +1,46 @@
+Pour tenter de rester le plus simple et concis possible, voici une liste de points importants illustrant ce que propose `Ticketux` et son fonctionnement global:
+- Plateforme en ligne (acheteur et organisateur) compatible Mobile, Tablette et Bureau.
+- Tarification unique (pas de fonctionnalité limité, supplément ou autre restrictions)
+- Billets PDF avec personnalisation de l’entièreté de la page
+- Billets PDF en mode économie d'encre en cas d'impression
+- Billets Apple Wallet
+- Mail de confirmation incluant un événement à ajouter à un agenda/calendrier (dont Google Calendar dans Gmail)
+- Mail de confirmation incluant les billets en PDF sans application externe
+- Aucun frais pour l'organisateur (excepté en cas de remboursement de masse)
+- Les frais pour l'acheteur sont par commande et non pas billets
+- Les frais pour l'acheteur s'élèvent à `(0.35€ fixe + 3.5% du total de la commande)`
+- Les frais sont calculé dès que le choix des billets est terminé et connu à l'avance
+- Les frais couvrent les commissions bancaires et les frais de services de Ticketux, il n'y a pas de frais supplémentaires
+- Possibilité de vendre les tickets par vagues (waves) sur base du stock disponible ou sur base d'un calendrier
+- Creation de tickets Guests (privés et gratuit) intégré
+- Page de vente privée avec des tickets spéciaux pour des acheteurs VIP ou séparés
+- Possibilité de mettre à jour n'importe quel option à n'importe quel moment
+- Détections d'erreurs lors de l'envoie du mail de confirmation (email inexistant, boite pleine, ... dans la limite du possible)
+- Possibilité de faire des tickets multiple (Squad / Group tickets)
+- Intégration avec TicketSwap automatique
+- Activation de SecureSwap automatique (la vente sur TicketSwap assure que le billet est valable et revendable avant de le vendre)
+- Notifications en direct des ventes (via Telegram pour l'instant)
+- Demande de paiement à n'importe quel moment (sans frais) avant/pendant/après l'évènement
+- Support de plusieurs comptes (privé, pro, asbl, etc.) par utilisateur
+- Fonction de scan avec des comptes unique éphémère via un simple qrcode
+- Page en ligne avec les billets, leur validité et toutes les informations nécessaire pour l'acheteur
+- Possibilité de demander un pourboire libre aux acheteurs (permettant de faire une sorte de don également)
+- Demande explicite nécessaire pour exploiter les noms et adresse email des acheteurs si ils ont conscenti
+- Système d'invitation pour inviter des nouveaux membres
+- Système de template permettant de personaliser l'email de confirmation ou d'envoyer des mails spéciaux
+- Possibilité de lister tous les événements d'un organisateur précis si il le souhaite
+- Possibilité de faire une vente non référencée sur la page d'accueil de la plateforme
+- Prévisualisation de la page de vente sans mettre l'événement en ligne
+- Création et utilisations de code de réductions (coupon)
+- Check-in (scan des billets) sans application externe
+- Suivi en live des participants scannés à l'entrée
+- Possibilité de faire une vente rapide via une tablette ou un téléphone
+- Webhook personalisé pour étendre vous même le site si vous le souhaitez
+- Statistiques détaillé des visiteurs, scanneurs, heure d’affluence au scan, etc.
+- Listing complets des ventes effectués et récupération des tickets d'un acheteur facilement
+- Rappel d'un paiement en attente sur la page de base d'un événement (pour un acheteur qui n'a pas fini son paiement)
+- Ouverture de la vente d'un événement à une date/heure précise avec compte à rebours
+- Validation d'un compte IBAN pour éviter les erreurs
+- Gestion d'un événement depuis plusieurs comptes (avec restrictions d'accès)
+
+(Et la liste n'est pas encore finie)
