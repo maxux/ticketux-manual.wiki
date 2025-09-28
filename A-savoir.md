@@ -1,5 +1,12 @@
 Certaines options ont un impacte sur le fonctionnement d'autres options sans vraiment être clairement expliqué sur la plateforme. A chaque mise à jour, les messages d'aides s'améliorent pour donner plus de précisions sur les effets des composants mais parfois c'est difficile de trouver le bon endroit pour clarifier les choses. Cette page regroupe des explications toujours bon à garder à l'esprit lors de vos changements pour un événement.
 
+# Payouts
+- Il n'y a pas de versement d'argent implicite en fin de promotion d'event ou autre moment
+- Chaque retrait d'argent doit être fait via l'onglet « Payouts » d'un évenement
+- Vous pouvez demander un retrait de la sommes que vous voulez (disponible) à n'importe quel moment de la vente, sans frais
+- Chaque retrait peut être effectué sur un compte différent, avec un nom différent (en cas de multiple organisateurs par exemple)
+- Une fois une demande de paiement reçu, le virement instantané est effectué dans la journée au maximum en principe (habituellement quelques minutes ou heures)
+
 # Settings
 - Si vous cochez la case demandant le consentement de l'acheteur pour utiliser son adresse email à des fins promotionnels, lors de la dernière étape avant le paiement, l'acheteur à la possibilité de cocher une case pour donner son consentement. Cette case **n'est pas cochée** automatiquement (c'est une pratique illégale) et cette case n'est pas obligatoire. Bien que sur la page 'Orders', vous puissiez voir le nom et l'adresse email de vos clients, sans leur consentements vous ne pouvez légalement pas utiliser ces informations. Pour récupérer la liste des clients qui ont donnés leur consentement, une option 'Export' est disponible sur la page 'Orders'.
 
